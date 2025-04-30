@@ -1,5 +1,3 @@
-# Code Standards
-
 This document outlines the coding standards we adhere to in the `wptsp` WordPress theme starter pack. Following these standards ensures consistency, readability, and maintainability across the codebase.
 
 ## Table of Contents
