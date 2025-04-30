@@ -1,4 +1,4 @@
-# WordPress Theme Starter Pack
+## WordPress Theme Starter Pack
 
 A modern WordPress theme development starter pack with Webpack, SCSS, Bootstrap, and advanced development tooling.
 
